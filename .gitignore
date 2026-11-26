@@ -1,0 +1,45 @@
+.DS_Store
+*.swp
+*~
+__pycache__/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.production
+code/Backend/.env
+
+# Node
+node_modules/
+Frontend/node_modules/
+code/Frontend/node_modules/
+build/
+Frontend/build/
+code/Frontend/build/
+*.zip
+
+# Go binaries
+bin/
+Backend/bin/
+code/Backend/bin/
+*.exe
+*.test
+*.prof
+
+# LaTeX build auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# MkDocs build output
+site/
+.cache/

@@ -1,0 +1,334 @@
+
+/* .App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.navbar {
+  background: white;
+  height: 60px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.LinkProfile{
+  font-size: 1.5rem;
+  color: #3D2C8D;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.dropdown-image {
+  cursor: pointer;
+  height: 50px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-menu a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-menu a:hover {
+  border-radius: 10px;
+  background-color: #f1f1f1;
+  text-shadow: #282c34;
+  font-weight: bold;
+  color: #705fbe;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #D9D9D9;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin-bottom: 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card img {
+  height: 200px;
+  /* width: 300px; */
+  border-radius: 15px;
+  transition: border 0.3s ease, filter 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid transparent;
+}
+
+.card:hover img {
+  filter: brightness(90%);
+  border-color: #A29BFE;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.card h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: color 0.3s ease, font-size 0.3s ease, text-shadow 0.3s ease;
+}
+
+.card:hover h3 {
+  color: #3D2C8D;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f9;
+}
+@font-face{
+  font-family: myfont;
+  src: url(../src/font/OtomanopeeOne-Regular.ttf)
+}
+.container-auth {
+  display: flex;
+  max-width: 950px;
+  width: 90%;
+  margin: 40px auto;
+  border: 1px solid #d1d5db;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  min-height: 520px;
+}
+
+.features-section-auth {
+  flex: 1;
+  background-image: url('../src/assets/im.jpg'); 
+  background-size: cover;
+  background-position: center;
+  padding: 36px 28px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.features-card-overlay {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 28px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.features-section-auth h2 {
+  font-size: 24px;
+  color: #3D2C8D;
+  margin-bottom: 16px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.features-section-auth ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-section-auth li {
+  font-size: 15px;
+  margin-bottom: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #2b2a2a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-section-auth {
+  flex: 1.1;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #D4D0CA;
+}
+
+.form-section-heading-auth {
+  color: #FFFFFF;
+  background-color: #4a4a8a;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.form-toggle-auth {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-toggle-auth button {
+  background-color: #f4f4f9;
+  border: 1px solid #d1d5db;
+  padding: 8px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #4a4a8a;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.form-toggle-auth .active {
+  background-color: #4a4a8a;
+  color: #fff;
+  border-color: #4a4a8a;
+}
+
+.form-auth {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-auth h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #3D2C8D;
+  margin-bottom: 4px;
+}
+
+.form-auth p {
+  color: #4b5563;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.form-auth input {
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  border: 1px solid #b8b1a8;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #ffffff !important;
+  color: #1f2937 !important;
+  opacity: 1 !important;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-auth input:focus {
+  border-color: #4a4a8a;
+  box-shadow: 0 0 0 3px rgba(74, 74, 138, 0.25);
+  background-color: #ffffff !important;
+}
+
+.form-auth input::placeholder {
+  color: #8c827a;
+}
+
+.form-auth button.sign-in,
+.form-auth button.sign-up {
+  background-color: #4a4a8a;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.form-auth button.sign-in:hover,
+.form-auth button.sign-up:hover {
+  background-color: #3b3b7a;
+}
+
+input, textarea {
+  background-color: #ffffff;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+  .container-auth {
+    flex-direction: column; /* Stacks elements vertically on smaller screens */
+    padding: 15px; /* Reduce padding for smaller screens */
+  }
+}
+
+/* For very small screens, you may want to adjust padding or spacing even further */
+@media screen and (max-width: 480px) {
+  .container-auth {
+    padding: 10px; /* Smaller padding on very small screens */
+  }
+}
