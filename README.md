@@ -1,5 +1,5 @@
 # UCS503 – Software Engineering (Project)
-## Collaborative Study Platform (C-S-P)
+## Collaborative Study Platform 
 
 **Group: 5, BE Third Year, Computer Science and Engineering**  
 **Thapar Institute of Engineering and Technology, Patiala**  
