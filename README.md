@@ -1,4 +1,4 @@
-# UCS503 – Software Engineering (Project)
+# UCS503 – Software Engineering 
 ## Collaborative Study Platform 
 
 **Group: 5, BE Third Year, Computer Science and Engineering**  
