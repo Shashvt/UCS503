@@ -3,7 +3,7 @@
 
 **Group: 5, BE Third Year, Computer Science and Engineering**  
 **Thapar Institute of Engineering and Technology, Patiala**  
-**Submitted to:** Dr. Nisha Thakur  
+**Submitted to:** Nisha Thakur  
 **Evaluation:** End-Semester Evaluation (November 2026)  
 
 ### Team Members
