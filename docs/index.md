@@ -10,7 +10,7 @@
 - **1024170449** — Shashvt Sharma
 - **1024170441** — Lavish
 
-**Supervised by**: Dr. Nisha Thakur
+**Supervised by**:Nisha Thakur
 
 ---
 
