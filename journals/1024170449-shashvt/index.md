@@ -1,4 +1,4 @@
-# Shashvt Sharma’s Journal
+# Shashvt's Journal
 
 **Roll No:** 1024170449  
 **Name:** Shashvt Sharma  
