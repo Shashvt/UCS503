@@ -8,7 +8,7 @@
 
 ### Team Members
 - **1024170430** — Anirudh Sharma
-- **1024170449** — Shashvt Sharma
+- **1024170449** — Shashvt
 - **1024170441** — Lavish
 
 
