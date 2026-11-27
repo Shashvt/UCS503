@@ -1,4 +1,4 @@
 # Week 9
 
 I worked on the backend login endpoints and token verification middleware to keep user sessions secure.
-Lavish handled the classroom creation and join-class APIs in parallel so we could connect them later.
+I tested the authentication flow with sample requests to make sure invalid tokens were rejected properly.
